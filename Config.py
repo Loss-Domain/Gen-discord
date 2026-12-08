@@ -6,7 +6,7 @@ BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 
 # ---- Bot ----
-TOKEN = os.getenv("DISCORD_TOKEN", "MTU3OTcxODUxMDk4Mjk5NjAwMA.Gzg579.Istf0vPWoVSNgabryjwJIdRE9vcAdLAoQ13klk")
+TOKEN = os.getenv("DISCORD_TOKEN", "")
 OWNER_IDS = [1229082737609150544]          # bot owner(s) Discord user IDs
 PREFIX = "+"
 BOT_NAME = "IH8 GEN"
