@@ -132,5 +132,5 @@ async def setup(bot: commands.Bot):
     await bot.add_cog(General(bot))
     @commands.command()
     `\ async def(self,ctx):\`
-     `await bot.tree.sync()`
+    await self.bot.tree.sync(guild=discord.object(id=
      \`await ctx.send("Commands synced!")\`
